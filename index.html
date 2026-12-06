@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d16"><meta name="description" content="MONEYMAKER AI – dein unternehmerischer KI-Assistent">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<title>MONEYMAKER AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="brand"><div class="logo">M</div><div><h1>MONEYMAKER <span>AI</span></h1><small>BUILD • TEST • EARN</small></div></div>
+  <div class="status"><i></i> ONLINE</div>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">DEIN DIGITALER BUSINESS-PARTNER</div>
+  <h2>Aus Ideen werden<br><em>Einnahmen.</em></h2>
+  <p>Analysiere Chancen, entwickle Angebote und verbessere deine Strategie – Schritt für Schritt.</p>
+  <div class="stats">
+    <div><small>ERSTER UMSATZ</small><strong id="revenue">0,00 €</strong></div>
+    <div><small>NÄCHSTES ZIEL</small><strong>1,00 €</strong></div>
+  </div>
+</section>
+<section class="chat-wrap">
+  <div class="chat-head"><div><b>MoneyMaker</b><small>Business-Agent · Demo-Modus</small></div><button id="clear" class="ghost">Neuer Chat ↻</button></div>
+  <div id="messages" class="messages" aria-live="polite">
+    <div class="msg bot"><span class="avatar">M</span><div class="bubble"><b>Willkommen zurück.</b><br>Ich bin MONEYMAKER AI. Lass uns ein reales, legales Geschäftsmodell finden und testen. Was möchtest du als Erstes angehen?</div></div>
+  </div>
+  <div class="suggestions">
+    <button data-prompt="Finde drei Geschäftsideen, die ich ohne Startkapital testen kann.">💡 Geschäftsideen</button>
+    <button data-prompt="Erstelle einen konkreten Plan, um meinen ersten Euro online zu verdienen.">🎯 Erster Euro</button>
+    <button data-prompt="Hilf mir, ein digitales Produkt zu entwickeln und zu verkaufen.">📦 Digitales Produkt</button>
+  </div>
+  <form id="form"><input id="input" autocomplete="off" placeholder="Schreib deine Nachricht …" aria-label="Nachricht"><button class="send" aria-label="Senden">➤</button></form>
+  <div class="disclaimer">Demo-Version · Noch nicht mit einem externen KI-Modell verbunden</div>
+</section>
+</main>
+<footer><span>MONEYMAKER AI</span><span>Dein Ziel. Dein Unternehmen.</span></footer>
+</div>
+<script src="app.js"></script>
+</body></html>
